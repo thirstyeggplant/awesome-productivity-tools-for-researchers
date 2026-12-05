@@ -81,6 +81,7 @@ Most are free or open source; universities often license the paid ones. AI tools
 
 - [Think. Check. Submit.](https://thinkchecksubmit.org) - A checklist for judging whether a journal can be trusted.
 - [Directory of Open Access Journals](https://doaj.org) - Vetted open-access journals.
+- [JournalCompass](https://journalcompass.com) - Free bilingual search across 43,499 journals, with CAS quartiles, impact factors, review times, APCs and an AI journal matcher.
 - [Retraction Watch](https://retractionwatch.com) - Reports on retracted papers, with a database.
 
 ## Contributing
