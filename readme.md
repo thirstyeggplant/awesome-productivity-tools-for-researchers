@@ -32,7 +32,7 @@ Most are free or open source; universities often license the paid ones. AI tools
 - [bioRxiv](https://www.biorxiv.org) - Preprints in biology.
 - [CORE](https://core.ac.uk) - The largest collection of open-access papers.
 - [Unpaywall](https://unpaywall.org) - Finds a legal free copy of a paywalled paper.
-- [ScienceEcosystem](https://scienceecosystem.org) - A free, open-source search built on OpenAlex that shows how each paper is cited and which data and code belong to it.
+- [ScienceEcosystem](https://scienceecosystem.org) - A free, open-source ecosystem for science built on OpenAlex that connects each paper to its citations, data and code, with a library and PDF reader.
 
 ## Mapping a field
 
