@@ -47,6 +47,7 @@ Most are free or open source; universities often license the paid ones. AI tools
 - [Typst](https://typst.app) - A faster, simpler alternative to LaTeX.
 - [Writefull](https://www.writefull.com) - Language feedback trained on academic writing.
 - [Obsidian](https://obsidian.md) - Linked notes for reading and thinking.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Statistics and code
 
